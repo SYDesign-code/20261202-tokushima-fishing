@@ -1,0 +1,20 @@
+/* 所属クラブ専用 */
+.club-intro,.club-recruit,.club-list{background:#fff;border:1px solid #d6e4ea;padding:28px;margin:24px 0;border-radius:6px;}
+.club-intro{border-top:5px solid #168b9b;}
+.club-intro h2,.club-recruit h2{border:0;padding:0;margin:8px 0 12px;font-size:26px;}
+.club-kicker{font-size:12px;letter-spacing:2px;font-weight:bold;color:#147b88;margin:0;}
+.club-recruit{background:#eaf5f5;border-left:5px solid #168b9b;}
+.club-list h2{margin-top:0;}
+.club-note{font-size:13px;color:#526d7b;}
+.club-legend{display:inline-block;background:#e0f2e5;color:#21613c;padding:3px 12px;border:1px solid #b5d8bf;font-weight:bold;font-size:13px;}
+.club-scroll{overflow-x:auto;}
+.club-table{width:100%;min-width:660px;border-collapse:collapse;}
+.club-table th{background:#185875;color:#fff;font-size:14px;width:auto;}
+.club-table th,.club-table td{border:1px solid #d4e2e8;padding:13px 15px;vertical-align:middle;}
+.club-table .club-num{width:15%;text-align:center;}
+.club-table .club-name{width:35%;font-weight:bold;}
+.club-table .club-chair{width:20%;}
+.club-table .club-web{width:30%;}
+.club-table .club-alt td{background:#f0f6f8;}
+.club-table .club-host td{background:#e0f2e5;}
+@media(max-width:700px){.club-intro,.club-recruit,.club-list{padding:16px;}.club-intro h2,.club-recruit h2{font-size:21px;}.club-table th,.club-table td{padding:10px;}}

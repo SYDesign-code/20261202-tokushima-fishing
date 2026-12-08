@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="徳島県釣り連盟に所属するクラブをご紹介します。">
+  <title>所属クラブ | 徳島県釣り連盟</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="徳島県釣り連盟トップページ">
+      <span class="brand-mark" aria-hidden="true">釣</span>
+      <span class="brand-name">徳島県釣り連盟<small>TOKUSHIMA FISHING FEDERATION</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="global-nav" aria-label="メインメニュー">
+      <a href="#">トップページ</a><a href="#">連盟のあゆみ</a><a href="#">連盟規約</a>
+      <a class="active" href="#">所属クラブ</a><a href="#">委員会・総会</a><a href="#">お知らせ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">OUR CLUBS</p>
+        <h1>所属クラブ</h1>
+        <p class="hero-lead">釣りを愛する仲間が、ここに集う。</p>
+        <p class="hero-note">徳島県釣り連盟に所属するクラブをご紹介します。</p>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div class="intro-icon" aria-hidden="true">♧</div>
+      <div>
+        <p class="section-kicker">CLUB DIRECTORY</p>
+        <h2>徳島県内の所属クラブ</h2>
+        <p>各クラブの活動や情報をご覧いただけます。ホームページ・ブログを公開しているクラブは、リンクからご確認ください。</p>
+      </div>
+    </section>
+
+    <section class="directory section-wrap" aria-label="所属クラブ一覧">
+      <div class="directory-top">
+        <div>
+          <p class="section-kicker">FIND YOUR CLUB</p>
+          <h2>クラブ一覧</h2>
+          <p class="result-count"><strong id="resultCount">20</strong> <span>CLUBS</span> <small>掲載クラブ（サンプル表示）</small></p>
+        </div>
+        <div class="search-box">
+          <label for="clubSearch">クラブ名・クラブ番号で検索</label>
+          <div class="search-input-wrap">
+            <span aria-hidden="true">⌕</span>
+            <input id="clubSearch" type="search" placeholder="例：徳島、釣り、4" autocomplete="off">
+            <button id="clearSearch" type="button" aria-label="検索をクリア">×</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <span class="filter-label">表示：</span>
+        <button class="filter-button selected" data-filter="all" type="button">すべて</button>
+        <button class="filter-button" data-filter="link" type="button">ホームページ・ブログあり</button>
+      </div>
+
+      <div id="clubGrid" class="club-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <span>⌕</span><strong>該当するクラブが見つかりませんでした。</strong><p>検索キーワードを変えて、もう一度お試しください。</p>
+      </div>
+      <p class="data-note">※掲載内容・クラブ番号・リンク先はデザイン確認用のサンプルです。公開前に連盟から最新情報をご提供いただき、正式な内容へ差し替えてください。</p>
+    </section>
+
+    <section class="join-banner">
+      <div class="join-inner">
+        <div>
+          <p class="section-kicker">TOGETHER, LET'S ENJOY FISHING</p>
+          <h2>釣りの楽しさを、仲間とともに。</h2>
+          <p>所属クラブや連盟についてのお問い合わせは、連盟までご連絡ください。</p>
+        </div>
+        <a class="contact-link" href="mailto:">お問い合わせ <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#">徳島県釣り連盟</a>
+    <p>© Tokushima Fishing Federation. All Rights Reserved.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="徳島県釣り連盟の歴代名人をご紹介します。">
+  <title>歴代名人紹介 | 徳島県釣り連盟</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="徳島県釣り連盟トップページ">
+    <span class="brand-mark">釣</span>
+    <span class="brand-name">徳島県釣り連盟<small>TOKUSHIMA FISHING FEDERATION</small></span>
+  </a>
+  <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="global-nav" aria-label="メインメニュー">
+    <a href="#">トップページ</a><a href="#">連盟のあゆみ</a><a href="#">連盟規約</a>
+    <a href="#">所属クラブ</a><a href="#">委員会・総会</a><a href="#">お知らせ</a>
+    <a class="active" href="#">歴代名人紹介</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="hero-content">
+      <p class="eyebrow">LEGENDARY ANGLERS</p>
+      <h1>歴代名人紹介</h1>
+      <p class="hero-lead">受け継がれる技と、釣りへの想い。</p>
+      <p class="hero-note">徳島の釣り文化を築いてきた歴代名人をご紹介します。</p>
+    </div>
+    <div class="hero-wave"></div>
+  </section>
+
+  <section class="intro section-wrap">
+    <div class="intro-icon" aria-hidden="true">✦</div>
+    <div>
+      <p class="section-kicker">OUR LEGENDS</p>
+      <h2>名人たちの歩み</h2>
+      <p>歴代名人の皆さまが大切にされてきた言葉や愛用品とともに、その功績をご紹介します。</p>
+    </div>
+  </section>
+
+  <section class="history section-wrap">
+    <div class="section-heading">
+      <div><p class="section-kicker">FROM THE FIRST GENERATION</p><h2>歴代名人一覧</h2></div>
+      <p class="heading-caption">世代を選択すると、該当する名人をご覧いただけます。</p>
+    </div>
+    <div class="generation-tabs" role="group" aria-label="世代で絞り込む">
+      <button class="generation-tab active" data-generation="all">すべて</button>
+      <button class="generation-tab" data-generation="1">初代〜30代</button>
+      <button class="generation-tab" data-generation="31">31代〜60代</button>
+      <button class="generation-tab" data-generation="61">61代〜90代</button>
+      <button class="generation-tab" data-generation="91">91代〜120代</button>
+      <button class="generation-tab" data-generation="121">121代〜</button>
+    </div>
+    <div class="list-summary"><span id="visibleCount">8</span>名人を掲載 <small>（現在は画面で確認できる情報をもとにした仮データです）</small></div>
+    <div id="legendList" class="legend-list"></div>
+    <div class="data-notice">
+      <strong>掲載情報について</strong>
+      <p>お名前・所属クラブ等は現行ページの画像から読み取れる範囲で仮入力しています。写真・お言葉・愛用品は正式な画像データと内容をご提供いただいた後に差し替えてください。読み取りにくい箇所や未確認の情報は、公開前に必ずご確認ください。</p>
+    </div>
+  </section>
+
+  <section class="message-band">
+    <div class="message-inner">
+      <p class="section-kicker">PASSING THE TORCH</p>
+      <h2>先人たちの想いを、次の世代へ。</h2>
+      <p>釣りの技術と楽しさ、そして仲間を大切にする心を、これからも受け継いでいきます。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="footer-brand" href="#">徳島県釣り連盟</a>
+  <p>© Tokushima Fishing Federation. All Rights Reserved.</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
