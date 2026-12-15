@@ -1,4 +1,1 @@
-const toggle=document.getElementById('toggle');
-const nav=document.getElementById('nav');
-toggle.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+(function(){var b=document.getElementById('toggle'),n=document.getElementById('nav');if(!b||!n)return;b.onclick=function(){var closed=n.style.display==='none';n.style.display=closed?'block':'none';b.setAttribute('aria-expanded',closed?'true':'false');};function reset(){n.style.display=window.innerWidth<=700?'none':'';b.setAttribute('aria-expanded','false');}reset();window.addEventListener('resize',reset);})();
