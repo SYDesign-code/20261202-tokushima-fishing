@@ -1,0 +1,35 @@
+/* トップページの背景写真（試作版）。このCSSのみで背景の濃さを調整できます。 */
+body.ttr-background-preview {
+  background-color: #f4f8fa;
+  /* 薄い白の層を重ねて、写真の縦横比を維持します。 */
+  background-image:
+    linear-gradient(rgba(244,248,250,.20), rgba(244,248,250,.20)),
+    url("../images/ttr-background.webp");
+  background-position: center top, center top;
+  background-repeat: no-repeat, repeat-y;
+  background-size: 100% 100%, 100% auto;
+  background-attachment: scroll;
+}
+body.ttr-background-preview .home-main {
+  background-color: transparent;
+}
+/* 既存の各紹介ブロックの余白やレイアウトはそのまま。 */
+body.ttr-background-preview .home-main .photo-group,
+body.ttr-background-preview .home-main .photo-group:first-of-type {
+  background-color: rgba(255,255,255,.50);
+}
+body.ttr-background-preview .home-main .feature-copy p {
+  color: #29495b;
+}
+body.ttr-background-preview .home-main .home-en {
+  color: #134c58;
+}
+body.ttr-background-preview .home-main .home-notice {
+  background-color: rgba(255,255,255,.72);
+}
+@media (max-width: 700px) {
+  body.ttr-background-preview .home-main .photo-group,
+  body.ttr-background-preview .home-main .photo-group:first-of-type {
+    background-color: rgba(255,255,255,.65);
+  }
+}
