@@ -60,18 +60,39 @@ body#notice-preview:target .notice-list p {
   line-height: 24px;
 }
 
-/* トップのお知らせ見出しと一覧リンクを枠の中央に配置 */
+/* ホームページ・ビルダーの編集画面向け：flexを使わず中央に配置 */
 .home-notice .notice-label {
+  display: block;
   text-align: center;
+  padding: 20px 0;
+  min-height: 84px;
 }
-@media (min-width: 701px) {
+.home-notice .notice-label h2 {
+  display: block;
+  margin: 0;
+  white-space: nowrap;
+}
+.home-notice .notice-label a {
+  display: block;
+  white-space: nowrap;
+}
+/* スクリプトが実行されない編集画面などでは案内を表示 */
+.home-notice .home-notice-fallback {
+  margin: 0;
+  min-height: 80px;
+  padding: 4px 0;
+  line-height: 24px;
+}
+@media (max-width: 700px) {
   .home-notice .notice-label {
-    padding-left: 0;
-    padding-right: 0;
-    min-height: 84px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    padding: 0;
+    min-height: 0;
+  }
+  .home-notice .notice-label h2 {
+    display: inline-block;
+    margin-right: 12px;
+  }
+  .home-notice .notice-label a {
+    display: inline-block;
   }
 }
