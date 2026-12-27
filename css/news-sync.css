@@ -1,0 +1,77 @@
+/* お知らせページを更新元とし、トップには先頭3件のみ表示 */
+.latest-notice-panel { margin-bottom: 20px; }
+.latest-notice-panel .notice-list p {
+  margin: 0;
+  padding: 8px 0;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.latest-notice-panel .notice-list p + p { border-top: 1px solid #d6e4ea; }
+.latest-notice-panel .notice-list .date {
+  color: #56717f;
+  margin-right: 14px;
+  white-space: nowrap;
+}
+.home-notice-frame {
+  display: block;
+  width: 100%;
+  height: 80px;
+  border: 0;
+  background: transparent;
+}
+@media (max-width: 700px) {
+  .home-notice-frame { height: 126px; }
+}
+/* news.html#notice-preview はトップ用の表示。通常のnews.htmlには影響しない。 */
+body#notice-preview:target {
+  margin: 0;
+  background: transparent;
+  color: #17384b;
+  font-size: 14px;
+  line-height: 24px;
+}
+body#notice-preview:target > header,
+body#notice-preview:target > .pagehead,
+body#notice-preview:target > footer,
+body#notice-preview:target > main > :not(.latest-notice-panel) {
+  display: none;
+}
+body#notice-preview:target > main.wrap {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+body#notice-preview:target .latest-notice-panel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+body#notice-preview:target .latest-notice-panel > h2 { display: none; }
+body#notice-preview:target .notice-list > :nth-child(n+4) { display: none; }
+body#notice-preview:target .notice-list p {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+/* トップのお知らせ見出しと一覧リンクを枠の中央に配置 */
+.home-notice .notice-label {
+  text-align: center;
+}
+@media (min-width: 701px) {
+  .home-notice .notice-label {
+    padding-left: 0;
+    padding-right: 0;
+    min-height: 84px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}

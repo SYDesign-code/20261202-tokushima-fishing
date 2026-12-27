@@ -1,0 +1,8 @@
+/* 令和7年 入賞魚拓：写真の比率を保ち、元の解像度を超えて拡大しない */
+.gyotaku-r7-gallery .ce-photo img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto;
+}
