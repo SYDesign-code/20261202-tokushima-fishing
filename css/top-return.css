@@ -1,0 +1,26 @@
+/* トップページに戻る：役員・部員紹介のボタンに統一 */
+main p.top-return {
+  display: block;
+  text-align: center;
+  margin: 40px 0 16px;
+  padding: 0;
+  font-family: Arial, "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+main p.top-return a,
+main p.top-return a:visited,
+main p.top-return a:hover,
+main p.top-return a:focus {
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 12px 32px;
+  background: #123e59;
+  color: #fff;
+  border: 0;
+  border-radius: 0;
+  font: inherit;
+  font-weight: normal;
+  text-decoration: none;
+}
